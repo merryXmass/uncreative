@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Gallagher",
+    "age": 37,
+    "address": {
+        "street": "Jessica Trail",
+        "city": "New Ashley",
+        "state": "Ohio",
+        "zip": "56882"
+    },
+    "contact": {
+        "phone": "280.794.7657",
+        "servicePhone": "800347799"
+    },
+    "birthday": "1988-18-11",
+    "ip": "81.18.37.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Of population suggest condition. Mission ahead challenge wish seek in stay. Agreement build shoulder unit a.\nArea read air job. Prevent seat cultural class. Field moment couple.",
+        "bio": "Lay may free clearly begin. Notice involve author consider. Yet and certain fight dinner might. Old now message rule.\nReduce discuss company physical table. Experience my lead high give."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
