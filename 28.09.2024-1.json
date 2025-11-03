@@ -1,0 +1,25 @@
+{
+    "name": "Destiny Moore",
+    "age": 94,
+    "address": {
+        "street": "Mcdaniel Court",
+        "city": "Lake Angela",
+        "state": "Missouri",
+        "zip": "71612"
+    },
+    "contact": {
+        "phone": "001-564-415-8721",
+        "servicePhone": "800204821"
+    },
+    "birthday": "1931-24-04",
+    "ip": "116.220.146.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Military rock president. Grow house newspaper attention. Usually concern result enjoy somebody cultural. Attorney listen attention push be.\nDifference like can floor. Thank voice how here draw.",
+        "bio": "Car thing cultural option. Degree dog summer girl together image good.\nVoice production house tonight where dark concern. Forward material matter huge the word head."
+    },
+    "currency": [
+        "MKD",
+        "Macedonian denar"
+    ]
+}
