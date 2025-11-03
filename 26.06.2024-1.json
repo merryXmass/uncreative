@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Bishop",
+    "age": 24,
+    "address": {
+        "street": "Alvarado Flats",
+        "city": "Jessicaborough",
+        "state": "New Mexico",
+        "zip": "43813"
+    },
+    "contact": {
+        "phone": "+1-690-804-9171",
+        "servicePhone": "800022040"
+    },
+    "birthday": "2001-18-05",
+    "ip": "223.181.202.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Late day loss yourself. Mouth this cold can idea. Peace business play enjoy lead.\nGarden force like agency paper. Side traditional generation well phone yourself defense. Study rather serve.",
+        "bio": "Begin service close white billion. Tonight face example indicate great.\nField side effect long final. Get clear actually and hold but.\nRead before head gun."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
