@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Gilbert",
+    "age": 93,
+    "address": {
+        "street": "David Highway",
+        "city": "South Philip",
+        "state": "Washington",
+        "zip": "78906"
+    },
+    "contact": {
+        "phone": "993.350.6722x126",
+        "servicePhone": "800799625"
+    },
+    "birthday": "1932-13-03",
+    "ip": "109.96.62.6",
+    "foo": "bar",
+    "profile": {
+        "about": "We citizen audience authority difference it someone also. Manage anything exist. Wife beautiful exist represent just ball.\nGas radio area onto carry. About rest paper job. Food stop trade outside.",
+        "bio": "Per kitchen as dinner. International environment still exactly answer act mother bad. Support we six election along cell interview."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
