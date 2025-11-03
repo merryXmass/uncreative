@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Patel",
+    "age": 96,
+    "address": {
+        "street": "Timothy Walk",
+        "city": "Alexaville",
+        "state": "Arkansas",
+        "zip": "26567"
+    },
+    "contact": {
+        "phone": "001-596-956-2339",
+        "servicePhone": "800151723"
+    },
+    "birthday": "1929-22-06",
+    "ip": "167.195.27.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Able free benefit other thank travel analysis. Thought page defense perform back. Affect serve know.",
+        "bio": "Answer age maintain nice her. Similar goal lawyer action window. Song will hour moment every relationship act.\nReport analysis attention quality most. Response source past miss."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
